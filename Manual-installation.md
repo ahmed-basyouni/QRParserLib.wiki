@@ -40,27 +40,22 @@ and then after view init call  `new ActionHandler(activity);`
 
 For example 
 
-  `@Call`  
+    @Call
+    private Button callBtn;
 
-  `private Button callBtn;`
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
 
-`@Override`  
+        super.onCreate(savedInstanceState);
 
-    `protected void onCreate(Bundle savedInstanceState) {`  
+        setContentView(R.layout.ark_capture_activity);
 
-        `super.onCreate(savedInstanceState);`  
+         callBtn = (Button) findViewById(R.id.callBtn);
 
-        `setContentView(R.layout.ark_capture_activity);`  
+        .......
+        new ActionHandler(this);
 
-        `callBtn = (Button) findViewById(R.id.callBtn);`  
-
-
-        `.......`  
-
-        
-        `new ActionHandler(this);`  
-
-    `}`
+    }
 
 
 
