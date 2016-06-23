@@ -8,7 +8,7 @@ Welcome to the QRParserLib wiki!
 - get qr code using any QR reader Lib and then call `QRParser.getInstance().parseQRObject(text from qr reader , context)`
   which return a formatted string if you want to display it on textView , it would also generate a well formatted object 
   and save history.
-- To get the formatted object (for more details check following link) call `QRParser.getInstance().getBarCodeObject()`.
+- To get the formatted object (for more details check following [BarCodeObject](https://github.com/ahmed-basyouni/QRParserLib/wiki/BarCodeObject)) call `QRParser.getInstance().getBarCodeObject()`.
 - You can pass both values to listener by calling 
 
   `mOnQRCodeReadListener.onQRCodeRead(well formated text);`
