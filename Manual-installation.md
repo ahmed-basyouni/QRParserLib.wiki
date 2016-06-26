@@ -36,7 +36,7 @@ and that is it for parsing.
 @Call  
  
 
-and then after view init call  `new ActionHandler(activity);`
+and then before setContentView call  `QRParser.init(this);`
 
 For example 
 
@@ -47,13 +47,11 @@ For example
     protected void onCreate(Bundle savedInstanceState) {
 
         super.onCreate(savedInstanceState);
-
+        // call it before setContentView
+        QRParser.init(this);
         setContentView(R.layout.ark_capture_activity);
 
          callBtn = (Button) findViewById(R.id.callBtn);
-
-        .......
-        new ActionHandler(this);
 
     }
 
